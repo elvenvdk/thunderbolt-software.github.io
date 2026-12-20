@@ -169,8 +169,8 @@ function App() {
         <section id="home" className="hero" style={{
     backgroundImage: `
       linear-gradient(
-        rgba(8, 19, 35, 0.75),
-        rgba(8, 19, 35, 0.85)
+        rgba(8, 19, 35, 0.30),
+        rgba(8, 19, 35, 0.45)
       ),
       url("${constructionImage}")
     `,
