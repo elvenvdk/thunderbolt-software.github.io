@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
 import Logo from './assets/TBIconBlueText.png';
+import constructionImage from './assets/c-dustin-91AQt9p4Mo8-unsplash1.png';
 import "./App.css";
 
 const capabilities = [
@@ -165,7 +166,15 @@ function App() {
       </header>
 
       <main>
-        <section id="home" className="hero">
+        <section id="home" className="hero" style={{
+    backgroundImage: `
+      linear-gradient(
+        rgba(8, 19, 35, 0.75),
+        rgba(8, 19, 35, 0.85)
+      ),
+      url("${constructionImage}")
+    `,
+  }}>
           <div className="container hero-content">
             <p className="eyebrow hero-eyebrow">
               Thunderbolt Construction Management System

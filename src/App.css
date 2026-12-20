@@ -172,26 +172,16 @@ textarea:focus-visible {
 /* Hero */
 
 .hero {
-  position: relative;
   display: flex;
   align-items: center;
-  min-height: min(680px, 80vh);
+  min-height: 680px;
 
   color: #ffffff;
   background-color: #101b2c;
-
-  background-image:
-    linear-gradient(
-      90deg,
-      rgba(8, 19, 35, 0.92) 0%,
-      rgba(8, 19, 35, 0.78) 45%,
-      rgba(8, 19, 35, 0.45) 100%
-    ),
-    url("./assets/c-dustin-91AQt9p4Mo8-unsplash1.png");
-
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
+  background-attachment: scroll;
 }
 
 .hero-content {
@@ -511,20 +501,13 @@ h3 {
 
     .hero {
     min-height: 480px;
-
-    background-image:
-      linear-gradient(
-        rgba(8, 19, 35, 0.75),
-        rgba(8, 19, 35, 0.85)
-      ),
-      url("/images/construction.png");
-
-    background-position: 60% center;
+    background-position: 65% center;
+    background-attachment: scroll;
   }
 
-  .hero-content {
+    .hero-content {
     padding-block: 64px;
-  }
+    }
 
   h1 {
     font-size: clamp(2.6rem, 10vw, 4rem);
